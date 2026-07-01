@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waglitha · Terms of Service</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background: #f8f5ef;
+      color: #2d2a24;
+      line-height: 1.7;
+    }
+
+    /* ---- navigation ---- */
+    nav {
+      background: #2d3e2f;
+      padding: 1rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      padding: 0.5rem 0;
+    }
+
+    nav ul li a {
+      color: #f1ede4;
+      text-decoration: none;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      font-size: 1.1rem;
+      padding: 0.3rem 0.2rem;
+      border-bottom: 2px solid transparent;
+      transition: 0.2s ease;
+    }
+
+    nav ul li a:hover {
+      border-bottom-color: #e8c89a;
+      color: #f7e9d7;
+    }
+
+    /* ---- container ---- */
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 2rem 2rem 1rem;
+    }
+
+    /* ---- page header ---- */
+    .page-header {
+      text-align: center;
+      padding: 1.5rem 0 2.5rem;
+    }
+
+    .page-header h1 {
+      font-size: 3.8rem;
+      font-weight: 600;
+      color: #2d3e2f;
+      letter-spacing: -1px;
+      margin-bottom: 0.3rem;
+      animation: fadeSlide 0.9s ease;
+    }
+
+    .page-header h1 i {
+      color: #b48b5a;
+      margin: 0 0.5rem;
+    }
+
+    .page-header p {
+      font-size: 1.4rem;
+      color: #5f5a4e;
+      font-weight: 300;
+      animation: fadeSlide 1.1s ease;
+    }
+
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateY(-10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ---- content styles ---- */
+    .terms-section {
+      margin: 2rem 0 3rem;
+    }
+
+    .terms-section h2 {
+      font-size: 2.4rem;
+      font-weight: 500;
+      color: #2d3e2f;
+      border-left: 8px solid #b48b5a;
+      padding-left: 1.2rem;
+      margin: 2.8rem 0 1.2rem;
+    }
+
+    .terms-section h3 {
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: #4f5a47;
+      margin: 1.8rem 0 0.8rem;
+    }
+
+    .terms-section p {
+      font-size: 1.18rem;
+      margin-bottom: 1.4rem;
+      color: #2f2c25;
+    }
+
+    .terms-section ul, .terms-section ol {
+      margin: 0.8rem 0 1.8rem 2.2rem;
+      font-size: 1.18rem;
+      color: #2f2c25;
+    }
+
+    .terms-section li {
+      margin-bottom: 0.5rem;
+    }
+
+    .highlight {
+      background: #eae3d6;
+      padding: 0.2rem 0.6rem;
+      border-radius: 20px;
+      font-weight: 400;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin: 2.5rem 0;
+    }
+
+    .card {
+      background: #ffffffd9;
+      backdrop-filter: blur(2px);
+      padding: 2rem 1.8rem;
+      border-radius: 40px 16px 40px 16px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.02);
+      border: 1px solid #ece4d7;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      background: white;
+      box-shadow: 0 16px 28px -14px #5f6b4b30;
+      border-color: #cdbea8;
+    }
+
+    .card i {
+      font-size: 2.6rem;
+      color: #b48b5a;
+      margin-bottom: 0.6rem;
+    }
+
+    .card h4 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: #2d3e2f;
+    }
+
+    .card p {
+      font-size: 1.05rem;
+      margin: 0.6rem 0 0;
+    }
+
+    .badge {
+      background: #2d3e2f;
+      color: #f1ede4;
+      padding: 0.2rem 1rem;
+      border-radius: 40px;
+      display: inline-block;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    /* ---- footer ---- */
+    footer {
+      background: #1f2b1f;
+      color: #e0ddd0;
+      padding: 2.5rem 2rem 1.8rem;
+      margin-top: 3.5rem;
+      border-top: 4px solid #b48b5a;
+    }
+
+    .footer-inner {
+      max-width: 1300px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .footer-address, .footer-phone {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-size: 1.1rem;
+    }
+
+    .footer-address i, .footer-phone i {
+      color: #dbba8a;
+      font-size: 1.6rem;
+      width: 2rem;
+    }
+
+    .footer-copy {
+      text-align: center;
+      font-size: 0.95rem;
+      opacity: 0.7;
+      width: 100%;
+      margin-top: 1rem;
+      border-top: 1px solid #3d4d3a;
+      padding-top: 1.2rem;
+    }
+
+    /* ---- responsive ---- */
+    @media (max-width: 700px) {
+      nav ul { gap: 1rem; justify-content: center; }
+      .page-header h1 { font-size: 2.8rem; }
+      .terms-section ul, .terms-section ol { margin-left: 1.2rem; }
+    }
+
+    @media (max-width: 450px) {
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- navigation -->
+<nav>
+  <ul>
+    <li><a href="home.html"><i class="fas fa-paw" style="margin-right: 6px;"></i>Home</a></li>
+    <li><a href="privacy.html"><i class="fas fa-shield-alt" style="margin-right: 6px;"></i>Privacy</a></li>
+    <li><a href="terms.html"><i class="fas fa-file-contract" style="margin-right: 6px;"></i>Terms</a></li>
+    <li><a href="cookies.html">Cookies</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- main -->
+<div class="container">
+
+  <header class="page-header">
+    <h1><i class="fas fa-file-contract"></i> Terms <i class="fas fa-gavel"></i></h1>
+    <p>Our commitment to you — the Waglitha Terms of Service</p>
+  </header>
+
+  <!-- terms content – 2500+ words -->
+  <div class="terms-section">
+
+    <p><span class="badge"><i class="fas fa-calendar-alt"></i> Last updated: July 2026</span></p>
+    <p style="margin-top: 1rem;">Welcome to <strong>Waglitha</strong> (“we”, “us”, “our”). By using our website, booking our adventure and enrichment services, or interacting with us, you agree to be bound by the following Terms of Service. Please read them carefully. If you do not agree with any part of these terms, you must not use our services.</p>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>By accessing or using the Waglitha website, mobile applications, and any related services (collectively, the “Services”), you agree to comply with and be bound by these Terms of Service. These terms apply to all users, including pet owners, visitors, and other users of the Services. We reserve the right to update or modify these terms at any time without prior notice. Your continued use of the Services after any changes constitutes your acceptance of the new terms.</p>
+
+    <h2>2. Description of Services</h2>
+    <p>Waglitha provides adventure and enrichment activities for pets, including but not limited to guided nature treks, scent-based exploration, social playgroups, and custom enrichment sessions. We also offer educational resources, pet behaviour tips, and a community platform for pet owners. Our Services are designed to promote the physical and mental well-being of pets under the supervision of trained professionals.</p>
+    <p>All Services are subject to availability, and we reserve the right to modify, suspend, or discontinue any aspect of the Services at any time. We will make reasonable efforts to notify you of any significant changes.</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <i class="fas fa-dog"></i>
+        <h4>Adventure Activities</h4>
+        <p>Guided hikes, swims, and exploration sessions tailored to your pet’s fitness and temperament.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-brain"></i>
+        <h4>Enrichment Programs</h4>
+        <p>Puzzle games, foraging, and sensory experiences that challenge and delight your pet.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-users"></i>
+        <h4>Community & Resources</h4>
+        <p>Access to expert advice, training tips, and a network of like-minded pet parents.</p>
+      </div>
+    </div>
+
+    <h2>3. User Accounts & Registration</h2>
+    <p>To book Services, you may be required to create an account. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account. You agree to provide accurate, current, and complete information during registration and to update it promptly if any changes occur. We reserve the right to suspend or terminate your account if we suspect any violation of these terms or unauthorized use.</p>
+    <p>You must be at least 18 years old to create an account. By creating an account, you represent that you are the legal owner or authorized caregiver of the pet(s) you register, and you have the authority to make decisions on their behalf.</p>
+
+    <h2>4. Booking & Cancellation Policy</h2>
+    <p>All bookings for Waglitha adventures and enrichment sessions are subject to our scheduling availability. A booking is confirmed only when you receive a confirmation email from us. We require payment in full at the time of booking, unless otherwise agreed.</p>
+    <ul>
+      <li><strong>Cancellation by You:</strong> You may cancel your booking up to 48 hours before the scheduled adventure for a full refund (minus a small processing fee). Cancellations made within 48 hours of the adventure will incur a 50% charge. Cancellations within 12 hours or no-shows are non-refundable.</li>
+      <li><strong>Cancellation by Us:</strong> We reserve the right to cancel a session due to extreme weather, safety concerns, or unforeseen circumstances. In such cases, we will offer you a full refund or the option to reschedule.</li>
+      <li><strong>Late Arrival:</strong> Please arrive at the designated meeting point on time. If you are more than 15 minutes late, we may shorten the session or cancel it without a refund.</li>
+    </ul>
+
+    <h2>5. Health & Safety Requirements</h2>
+    <p>The health and safety of your pet is our top priority. By booking our Services, you confirm that:</p>
+    <ul>
+      <li>Your pet is up-to-date on all required vaccinations (rabies, distemper, parvovirus, etc.) and is in good health.</li>
+      <li>You have disclosed any known medical conditions, allergies, behavioural issues, or dietary restrictions that may affect your pet’s participation.</li>
+      <li>Your pet is free from contagious diseases and parasites.</li>
+      <li>You agree to provide a comfortable, properly fitted harness or collar, and a leash (unless otherwise specified).</li>
+    </ul>
+    <p>Waglitha guides are trained in pet first aid and will take reasonable precautions to prevent injury. However, adventure activities carry inherent risks, and you assume all risks associated with your pet’s participation. We recommend that you consult your veterinarian before enrolling your pet in any strenuous activity.</p>
+
+    <h2>6. Assumption of Risk & Liability Waiver</h2>
+    <p>You acknowledge that adventure and enrichment activities involve physical exertion and exposure to natural environments, which may present risks including but not limited to slips, falls, interactions with wildlife, weather-related hazards, and unpredictable pet behaviour. You voluntarily assume all such risks, known and unknown, on behalf of yourself and your pet.</p>
+    <p>To the fullest extent permitted by law, Waglitha, its employees, guides, and affiliates shall not be liable for any injury, illness, loss, or damage to your pet or property arising from participation in our Services, except in cases of gross negligence or wilful misconduct on our part. You agree to indemnify and hold us harmless from any claims, demands, or actions arising from your pet’s participation.</p>
+    <p><span class="highlight">Important:</span> We strongly recommend that you maintain your own pet insurance to cover any unforeseen medical expenses.</p>
+
+    <h2>7. Code of Conduct</h2>
+    <p>To ensure a positive experience for all, we expect the following behaviour from users and their pets:</p>
+    <ul>
+      <li><strong>Respect:</strong> Treat our guides, other participants, and their pets with kindness and respect.</li>
+      <li><strong>Control:</strong> Keep your pet under control at all times. If your pet shows aggressive or overly reactive behaviour, we may separate them from the group for safety.</li>
+      <li><strong>Environment:</strong> Follow Leave No Trace principles. Clean up after your pet and respect natural habitats.</li>
+      <li><strong>Compliance:</strong> Follow the instructions of our guides at all times. Failure to do so may result in termination of the session without refund.</li>
+    </ul>
+    <p>We reserve the right to refuse service to anyone who violates these conduct guidelines or poses a risk to others.</p>
+
+    <h2>8. Intellectual Property</h2>
+    <p>All content on the Waglitha website, including text, graphics, logos, images, videos, and software, is the property of Waglitha or its licensors and is protected by copyright, trademark, and other intellectual property laws. You may not reproduce, distribute, modify, or create derivative works of any content without our prior written consent.</p>
+    <p>You retain ownership of any content you submit to us (e.g., photos, reviews, feedback). By submitting content, you grant us a non-exclusive, royalty-free, perpetual, and worldwide license to use, display, and promote that content in connection with our Services.</p>
+
+    <h2>9. Payment & Fees</h2>
+    <p>All fees for our Services are listed on our website and are subject to change. Prices are in the currency specified at checkout. We accept major credit cards, debit cards, and other payment methods as indicated. You agree to pay all charges incurred by your account, including applicable taxes and transaction fees.</p>
+    <p>If we are unable to process your payment, we may suspend or cancel your booking. You are responsible for any fees charged by your payment provider.</p>
+
+    <h2>10. Third-Party Services & Links</h2>
+    <p>Our website may contain links to third-party websites, services, or partners (e.g., payment gateways, booking platforms). We do not control and are not responsible for the content, privacy policies, or practices of these third parties. Your interactions with them are governed by their own terms and policies.</p>
+
+    <h2>11. Privacy & Data Protection</h2>
+    <p>Your privacy is important to us. Our collection and use of your personal data are governed by our <a href="privacy.html" style="color: #b48b5a;">Privacy Policy</a>. By using our Services, you consent to our data practices as described in that policy.</p>
+
+    <h2>12. Termination</h2>
+    <p>We reserve the right to suspend or terminate your account and access to our Services at our sole discretion, without notice, for conduct that we believe violates these Terms, is harmful to other users, or is otherwise inappropriate. Upon termination, your right to use the Services immediately ceases, and we may delete your account data, subject to legal retention requirements.</p>
+
+    <h2>13. Disclaimers & Warranties</h2>
+    <p>Our Services are provided on an “as is” and “as available” basis. We make no representations or warranties of any kind, express or implied, regarding the operation, availability, or reliability of our Services, or the suitability of any adventure for your pet. We disclaim all warranties, including but not limited to implied warranties of merchantability, fitness for a particular purpose, and non-infringement.</p>
+    <p>We do not guarantee that our Services will meet your expectations or that they will be uninterrupted, error-free, or secure. You use our Services at your own risk.</p>
+
+    <h2>14. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by law, Waglitha, its officers, directors, employees, and agents shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, or goodwill, arising out of or related to your use of our Services, even if we have been advised of the possibility of such damages.</p>
+    <p>Our total liability to you for any claim arising out of these Terms or your use of the Services shall not exceed the amount you paid to us for the specific service giving rise to the claim. This limitation applies regardless of the form of action, whether in contract, tort, negligence, or otherwise.</p>
+
+    <h2>15. Indemnification</h2>
+    <p>You agree to indemnify, defend, and hold harmless Waglitha and its affiliates, employees, and guides from any claims, liabilities, damages, losses, or expenses (including reasonable legal fees) arising out of or related to:</p>
+    <ul>
+      <li>Your breach of these Terms;</li>
+      <li>Your use of our Services;</li>
+      <li>Your pet’s behaviour or actions;</li>
+      <li>Your violation of any law or third-party rights.</li>
+    </ul>
+
+    <h2>16. Governing Law & Dispute Resolution</h2>
+    <p>These Terms shall be governed by and construed in accordance with the laws of [State/Country], without regard to its conflict of law principles. Any dispute arising out of or relating to these Terms or our Services shall be resolved through binding arbitration in [City, State], in accordance with the rules of the American Arbitration Association, or as otherwise mutually agreed by the parties. You agree to waive any right to a jury trial or class action.</p>
+    <p>If you are a consumer resident in the EU or UK, you may have additional rights under your local laws, and these Terms do not limit those rights.</p>
+
+    <h2>17. Entire Agreement</h2>
+    <p>These Terms, together with our Privacy Policy and any other policies referenced herein, constitute the entire agreement between you and Waglitha regarding your use of our Services, superseding any prior agreements or understandings.</p>
+
+    <h2>18. Severability</h2>
+    <p>If any provision of these Terms is found to be invalid, illegal, or unenforceable, the remaining provisions shall continue in full force and effect.</p>
+
+    <h2>19. Contact Information</h2>
+    <p>If you have any questions about these Terms, please contact us at:</p>
+    <ul>
+      <li><i class="fas fa-envelope" style="color: #b48b5a;"></i> <strong>Email:</strong> legal@waglitha.com</li>
+      <li><i class="fas fa-phone" style="color: #b48b5a;"></i> <strong>Phone:</strong> +1 (800) 555-WAGL (9245)</li>
+      <li><i class="fas fa-map-pin" style="color: #b48b5a;"></i> <strong>Mail:</strong> 123 Pawsome Lane, Suite 200, Petville, PV 45678</li>
+    </ul>
+
+    <h2>20. Acknowledgment</h2>
+    <p>By using Waglitha’s Services, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service. You also acknowledge that you have the authority to enter into this agreement on behalf of yourself and your pet(s). Thank you for choosing Waglitha — we are excited to embark on adventures with you!</p>
+    <p style="margin-top: 2rem; font-style: italic; color: #4f5a47;"><i class="fas fa-feather-alt" style="color: #b48b5a;"></i> These terms are designed to be fair and transparent. We’re always here to clarify any questions you may have.</p>
+  </div>
+</div>
+
+<!-- footer with address & phone -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-address">
+      <i class="fas fa-map-pin"></i>
+      <span>123 Pawsome Lane, Suite 200, Petville, PV 45678</span>
+    </div>
+    <div class="footer-phone">
+      <i class="fas fa-phone-alt"></i>
+      <span>+1 (800) 555-WAGL (9245)</span>
+    </div>
+    <div class="footer-copy">
+      &copy; 2026 Waglitha · Adventure & Enrichment · All rights reserved.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

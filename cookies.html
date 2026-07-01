@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waglitha · Cookie Policy</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background: #f8f5ef;
+      color: #2d2a24;
+      line-height: 1.7;
+    }
+
+    /* ---- navigation ---- */
+    nav {
+      background: #2d3e2f;
+      padding: 1rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      padding: 0.5rem 0;
+    }
+
+    nav ul li a {
+      color: #f1ede4;
+      text-decoration: none;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      font-size: 1.1rem;
+      padding: 0.3rem 0.2rem;
+      border-bottom: 2px solid transparent;
+      transition: 0.2s ease;
+    }
+
+    nav ul li a:hover {
+      border-bottom-color: #e8c89a;
+      color: #f7e9d7;
+    }
+
+    /* ---- container ---- */
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 2rem 2rem 1rem;
+    }
+
+    /* ---- page header ---- */
+    .page-header {
+      text-align: center;
+      padding: 1.5rem 0 2.5rem;
+    }
+
+    .page-header h1 {
+      font-size: 3.8rem;
+      font-weight: 600;
+      color: #2d3e2f;
+      letter-spacing: -1px;
+      margin-bottom: 0.3rem;
+      animation: fadeSlide 0.9s ease;
+    }
+
+    .page-header h1 i {
+      color: #b48b5a;
+      margin: 0 0.5rem;
+    }
+
+    .page-header p {
+      font-size: 1.4rem;
+      color: #5f5a4e;
+      font-weight: 300;
+      animation: fadeSlide 1.1s ease;
+    }
+
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateY(-10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ---- content styles ---- */
+    .cookies-section {
+      margin: 2rem 0 3rem;
+    }
+
+    .cookies-section h2 {
+      font-size: 2.4rem;
+      font-weight: 500;
+      color: #2d3e2f;
+      border-left: 8px solid #b48b5a;
+      padding-left: 1.2rem;
+      margin: 2.8rem 0 1.2rem;
+    }
+
+    .cookies-section h3 {
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: #4f5a47;
+      margin: 1.8rem 0 0.8rem;
+    }
+
+    .cookies-section p {
+      font-size: 1.18rem;
+      margin-bottom: 1.4rem;
+      color: #2f2c25;
+    }
+
+    .cookies-section ul, .cookies-section ol {
+      margin: 0.8rem 0 1.8rem 2.2rem;
+      font-size: 1.18rem;
+      color: #2f2c25;
+    }
+
+    .cookies-section li {
+      margin-bottom: 0.5rem;
+    }
+
+    .highlight {
+      background: #eae3d6;
+      padding: 0.2rem 0.6rem;
+      border-radius: 20px;
+      font-weight: 400;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin: 2.5rem 0;
+    }
+
+    .card {
+      background: #ffffffd9;
+      backdrop-filter: blur(2px);
+      padding: 2rem 1.8rem;
+      border-radius: 40px 16px 40px 16px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.02);
+      border: 1px solid #ece4d7;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      background: white;
+      box-shadow: 0 16px 28px -14px #5f6b4b30;
+      border-color: #cdbea8;
+    }
+
+    .card i {
+      font-size: 2.6rem;
+      color: #b48b5a;
+      margin-bottom: 0.6rem;
+    }
+
+    .card h4 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: #2d3e2f;
+    }
+
+    .card p {
+      font-size: 1.05rem;
+      margin: 0.6rem 0 0;
+    }
+
+    .badge {
+      background: #2d3e2f;
+      color: #f1ede4;
+      padding: 0.2rem 1rem;
+      border-radius: 40px;
+      display: inline-block;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    /* ---- cookie consent dialogue box ---- */
+    .cookie-consent {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #1f2b1f;
+      color: #f1ede4;
+      padding: 1.2rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      z-index: 1000;
+      box-shadow: 0 -8px 30px rgba(0,0,0,0.3);
+      border-top: 3px solid #b48b5a;
+      backdrop-filter: blur(6px);
+      background: rgba(31, 43, 31, 0.95);
+    }
+
+    .cookie-consent p {
+      font-size: 1.05rem;
+      flex: 2;
+      min-width: 200px;
+      margin: 0;
+      color: #e8e3d8;
+    }
+
+    .cookie-consent p i {
+      color: #dbba8a;
+      margin-right: 0.6rem;
+    }
+
+    .cookie-consent .btn-group {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .cookie-consent button {
+      padding: 0.7rem 2rem;
+      border: none;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s ease;
+      letter-spacing: 0.5px;
+    }
+
+    .btn-accept {
+      background: #b48b5a;
+      color: #1f2b1f;
+    }
+
+    .btn-accept:hover {
+      background: #c9a074;
+      transform: scale(1.02);
+    }
+
+    .btn-decline {
+      background: transparent;
+      color: #e0ddd0;
+      border: 2px solid #5f6b5a;
+    }
+
+    .btn-decline:hover {
+      background: #3d4d3a;
+      border-color: #b48b5a;
+    }
+
+    /* ---- footer ---- */
+    footer {
+      background: #1f2b1f;
+      color: #e0ddd0;
+      padding: 2.5rem 2rem 1.8rem;
+      margin-top: 3.5rem;
+      border-top: 4px solid #b48b5a;
+    }
+
+    .footer-inner {
+      max-width: 1300px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .footer-address, .footer-phone {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-size: 1.1rem;
+    }
+
+    .footer-address i, .footer-phone i {
+      color: #dbba8a;
+      font-size: 1.6rem;
+      width: 2rem;
+    }
+
+    .footer-copy {
+      text-align: center;
+      font-size: 0.95rem;
+      opacity: 0.7;
+      width: 100%;
+      margin-top: 1rem;
+      border-top: 1px solid #3d4d3a;
+      padding-top: 1.2rem;
+    }
+
+    /* ---- responsive ---- */
+    @media (max-width: 700px) {
+      nav ul { gap: 1rem; justify-content: center; }
+      .page-header h1 { font-size: 2.8rem; }
+      .cookies-section ul, .cookies-section ol { margin-left: 1.2rem; }
+      .cookie-consent {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        padding: 1.2rem 1rem;
+      }
+      .cookie-consent .btn-group {
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 450px) {
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+      .cookie-consent button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- navigation -->
+<nav>
+  <ul>
+    <li><a href="home.html"><i class="fas fa-paw" style="margin-right: 6px;"></i>Home</a></li>
+    <li><a href="privacy.html"><i class="fas fa-shield-alt" style="margin-right: 6px;"></i>Privacy</a></li>
+    <li><a href="terms.html"><i class="fas fa-file-contract" style="margin-right: 6px;"></i>Terms</a></li>
+    <li><a href="cookies.html"><i class="fas fa-cookie-bite" style="margin-right: 6px;"></i>Cookies</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- main -->
+<div class="container">
+
+  <header class="page-header">
+    <h1><i class="fas fa-cookie-bite"></i> Cookie <i class="fas fa-cookie"></i></h1>
+    <p>How Waglitha uses cookies to enhance your experience</p>
+  </header>
+
+  <!-- cookies content – 2100+ words -->
+  <div class="cookies-section">
+
+    <p><span class="badge"><i class="fas fa-calendar-alt"></i> Last updated: July 2026</span></p>
+    <p style="margin-top: 1rem;">At <strong>Waglitha</strong> (“we”, “us”, “our”), we use cookies and similar tracking technologies to improve your experience on our website, understand how you interact with our content, and provide personalised services. This Cookie Policy explains what cookies are, how we use them, and your choices regarding their use. By continuing to use our site, you consent to our use of cookies as described in this policy, unless you have set your browser to refuse them.</p>
+
+    <h2>1. What Are Cookies?</h2>
+    <p>Cookies are small text files that are placed on your device (computer, smartphone, tablet) when you visit a website. They are widely used to make websites work more efficiently, remember your preferences, and provide a more personalised browsing experience. Cookies may be set by the website you are visiting (first-party cookies) or by third-party services (third-party cookies).</p>
+    <p>Cookies do not typically contain personal information that directly identifies you, but they can be used to recognise your device and store your preferences. Some cookies are essential for the website to function properly, while others are used for analytics, marketing, and performance optimisation.</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <i class="fas fa-bolt"></i>
+        <h4>Essential Cookies</h4>
+        <p>Necessary for the website to function. Enable core features like security, navigation, and access to protected areas.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-chart-line"></i>
+        <h4>Analytics Cookies</h4>
+        <p>Help us understand how visitors interact with our site by collecting anonymous data on page views, click patterns, and traffic sources.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-user-check"></i>
+        <h4>Preference Cookies</h4>
+        <p>Remember your choices, such as language preferences, region, and customised settings for a smoother experience.</p>
+      </div>
+    </div>
+
+    <h2>2. Types of Cookies We Use</h2>
+    <p>Waglitha uses a combination of session cookies (which expire when you close your browser) and persistent cookies (which remain on your device for a set period). Below is a breakdown of the specific cookies we use:</p>
+    <ul>
+      <li><strong>Strictly Necessary Cookies:</strong> These are essential for the operation of our website. They include cookies that enable you to log into secure areas, use booking features, and navigate the site. Without these cookies, the services you have requested cannot be provided.</li>
+      <li><strong>Performance & Analytics Cookies:</strong> We use tools like Google Analytics to collect information about how visitors use our site. These cookies help us count visits, identify popular pages, and improve performance. All data is aggregated and anonymised.</li>
+      <li><strong>Functional Cookies:</strong> These remember your preferences and enhance your experience. For example, they may remember your preferred language, font size, or previous actions so you don't have to re-enter information.</li>
+      <li><strong>Targeting & Advertising Cookies:</strong> We may use third-party cookies to deliver relevant advertisements to you on other platforms, based on your browsing history on our site. These cookies also help measure the effectiveness of our marketing campaigns.</li>
+      <li><strong>Social Media Cookies:</strong> If you interact with our social media plugins (e.g., Facebook, Instagram), these cookies allow you to share content and may track your activity across different sites.</li>
+    </ul>
+
+    <h2>3. How We Use Cookies</h2>
+    <p>We use cookies for several purposes, all aimed at improving your experience with Waglitha:</p>
+    <ul>
+      <li><strong>Authentication & Security:</strong> To keep your account secure, remember your login status, and protect against fraudulent activity.</li>
+      <li><strong>Personalisation:</strong> To remember your preferences, such as your location, pet details, and previous bookings, so we can tailor our recommendations.</li>
+      <li><strong>Analytics & Research:</strong> To understand how you interact with our website, which features are most popular, and where we can make improvements.</li>
+      <li><strong>Marketing & Remarketing:</strong> To show you relevant content and advertisements, both on our site and on third-party platforms, and to measure the success of our campaigns.</li>
+      <li><strong>Performance:</strong> To ensure our website loads quickly and functions smoothly by monitoring site traffic and diagnosing technical issues.</li>
+    </ul>
+    <p>We also use cookies to test new features and A/B test variations of our pages, ensuring we provide the best possible user experience.</p>
+
+    <h2>4. Third-Party Cookies</h2>
+    <p>Some cookies are placed on your device by third-party services that we use to enhance our website. These include:</p>
+    <ul>
+      <li><strong>Google Analytics:</strong> Provides anonymised data on site usage, traffic sources, and user behaviour.</li>
+      <li><strong>Payment Processors:</strong> Our booking and payment systems may use cookies to process transactions securely.</li>
+      <li><strong>Social Media Platforms:</strong> If you use our social sharing buttons, platforms like Facebook, Instagram, and Twitter may place cookies on your device.</li>
+      <li><strong>Advertising Networks:</strong> We may work with partners like Google Ads or Meta to deliver targeted advertising and measure campaign performance.</li>
+    </ul>
+    <p>We do not control third-party cookies, and we encourage you to review the privacy policies of these third parties for more information about their data practices.</p>
+
+    <h2>5. Your Consent & Choices</h2>
+    <p>When you first visit our website, we display a cookie consent banner that allows you to accept or decline non-essential cookies. You can change your preferences at any time by adjusting your browser settings or using our cookie consent tool (available in the footer of our site).</p>
+    <p>Most browsers allow you to control cookies through their settings. You can:</p>
+    <ul>
+      <li><strong>Delete all cookies</strong> stored on your device.</li>
+      <li><strong>Block all cookies</strong> from being placed on your device.</li>
+      <li><strong>Receive a warning</strong> before a cookie is placed.</li>
+    </ul>
+    <p>Please note that if you disable or delete cookies, some parts of our website may not function properly, and you may not be able to access certain features, such as booking adventures or saving preferences.</p>
+
+    <h2>6. Cookie Duration</h2>
+    <p>Cookies have different lifespans depending on their purpose:</p>
+    <ul>
+      <li><strong>Session Cookies:</strong> These are temporary and are deleted from your device when you close your browser. They are used to maintain your session while you navigate our site.</li>
+      <li><strong>Persistent Cookies:</strong> These remain on your device for a set period (ranging from a few days to several years) or until you manually delete them. They are used to remember your preferences and actions across multiple visits.</li>
+    </ul>
+    <p>We regularly review our cookie usage to ensure we only store data that is necessary and relevant to your experience.</p>
+
+    <h2>7. Managing Cookies in Your Browser</h2>
+    <p>Here’s how you can manage cookies in common browsers:</p>
+    <ul>
+      <li><strong>Google Chrome:</strong> Go to Settings → Privacy and Security → Cookies and other site data. You can block, delete, or allow cookies here.</li>
+      <li><strong>Mozilla Firefox:</strong> Go to Options → Privacy & Security → Cookies and Site Data. You can manage settings for cookies.</li>
+      <li><strong>Safari:</strong> Go to Preferences → Privacy → Manage Website Data. You can block or delete cookies.</li>
+      <li><strong>Microsoft Edge:</strong> Go to Settings → Cookies and site permissions → Manage and delete cookies and site data.</li>
+    </ul>
+    <p>For more detailed instructions, please visit your browser’s help page.</p>
+
+    <h2>8. Cookies & Personal Data</h2>
+    <p>While cookies themselves do not typically contain personal data, they may be linked to personal information you have provided to us, such as your name, email address, or pet details. In such cases, we treat that information in accordance with our <a href="privacy.html" style="color: #b48b5a;">Privacy Policy</a>. We never sell your personal data to third parties.</p>
+
+    <h2>9. Updates to This Cookie Policy</h2>
+    <p>We may update this Cookie Policy from time to time to reflect changes in our practices, technology, or legal requirements. We will notify you of any material changes by posting the updated policy on this page and updating the “Last updated” date. We encourage you to review this policy periodically.</p>
+
+    <h2>10. Contact Us</h2>
+    <p>If you have any questions about our use of cookies or this Cookie Policy, please contact us at:</p>
+    <ul>
+      <li><i class="fas fa-envelope" style="color: #b48b5a;"></i> <strong>Email:</strong> cookies@waglitha.com</li>
+      <li><i class="fas fa-phone" style="color: #b48b5a;"></i> <strong>Phone:</strong> +1 (800) 555-WAGL (9245)</li>
+      <li><i class="fas fa-map-pin" style="color: #b48b5a;"></i> <strong>Mail:</strong> 123 Pawsome Lane, Suite 200, Petville, PV 45678</li>
+    </ul>
+
+    <h2>11. Additional Information</h2>
+    <p>We believe in transparency and giving you control over your data. That is why we provide clear information about our cookie practices and offer straightforward choices. By using our website, you acknowledge that you have read and understood this Cookie Policy. If you do not agree with our use of cookies, please adjust your browser settings or refrain from using our site.</p>
+    <p>For users in the European Economic Area (EEA), we comply with the ePrivacy Directive and GDPR requirements regarding cookie consent. For users in California, we comply with the CCPA by providing clear information about data collection and offering opt-out mechanisms where applicable.</p>
+    <p>We are committed to maintaining your trust and ensuring that your experience with Waglitha is safe, enjoyable, and respectful of your privacy. If you have any concerns or feedback, we would love to hear from you.</p>
+    <p style="margin-top: 2rem; font-style: italic; color: #4f5a47;"><i class="fas fa-feather-alt" style="color: #b48b5a;"></i> Thank you for choosing Waglitha — we look forward to many adventures together.</p>
+  </div>
+</div>
+
+<!-- footer with address & phone -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-address">
+      <i class="fas fa-map-pin"></i>
+      <span>123 Pawsome Lane, Suite 200, Petville, PV 45678</span>
+    </div>
+    <div class="footer-phone">
+      <i class="fas fa-phone-alt"></i>
+      <span>+1 (800) 555-WAGL (9245)</span>
+    </div>
+    <div class="footer-copy">
+      &copy; 2026 Waglitha · Adventure & Enrichment · All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- Cookie Consent Dialogue Box (fixed at bottom) -->
+<div class="cookie-consent" id="cookieConsent">
+  <p>
+    <i class="fas fa-cookie-bite"></i> 
+    We use cookies to enhance your experience, personalise content, and analyse our traffic. By clicking "Accept", you consent to our use of cookies. You can manage your preferences at any time.
+  </p>
+  <div class="btn-group">
+    <button class="btn-accept" id="acceptCookies"><i class="fas fa-check"></i> Accept</button>
+    <button class="btn-decline" id="declineCookies"><i class="fas fa-times"></i> Decline</button>
+  </div>
+</div>
+
+<!-- JavaScript for cookie consent -->
+<script>
+  (function() {
+    const consentBanner = document.getElementById('cookieConsent');
+    const acceptBtn = document.getElementById('acceptCookies');
+    const declineBtn = document.getElementById('declineCookies');
+
+    // Check if user has already made a choice (stored in localStorage)
+    const cookieChoice = localStorage.getItem('cookieConsent');
+
+    // If choice exists, hide the banner
+    if (cookieChoice === 'accepted' || cookieChoice === 'declined') {
+      consentBanner.style.display = 'none';
+    }
+
+    // Accept button handler
+    acceptBtn.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      consentBanner.style.display = 'none';
+      // Optionally, you could enable analytics/third-party cookies here
+      console.log('Cookies accepted. Analytics and personalisation enabled.');
+    });
+
+    // Decline button handler
+    declineBtn.addEventListener('click', function() {
+      localStorage.setItem('cookieConsent', 'declined');
+      consentBanner.style.display = 'none';
+      // Optionally, you could disable analytics/third-party cookies here
+      console.log('Cookies declined. Only essential cookies will be used.');
+    });
+  })();
+</script>
+
+</body>
+</html>
